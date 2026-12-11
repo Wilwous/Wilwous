@@ -10,7 +10,7 @@
 ![iOS](https://img.shields.io/badge/iOS-181717?style=flat-square&logo=apple&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-181717?style=flat-square&logo=apple&logoColor=white)
 
-[Telegram](https://t.me/wilwous) · [Email](mailto:wilwous@gmail.com) · [SOPAX](https://sopax.wilwous.ru/)
+[Telegram](https://t.me/wilwous) · [Email](mailto:wilwous@gmail.com) · [SOPAX](https://sopaxpro.ru/)
 
 </div>
 
@@ -51,9 +51,9 @@ Senior iOS Developer. Моя основная специализация — н�
 | Продукт | Назначение |
 | :--- | :--- |
 | **LMS 2.0** | Платформа обучения с кабинетами ученика, куратора и администратора, видеоуроками, тестированием, проверкой домашних заданий и отслеживанием прогресса. |
-| **Лендинг «Золотая ягода»** | Адаптивный сайт образовательного сообщества с интерактивными секциями и анимацией. |
-| **Telegram-бот «Золотая ягода»** | Знакомство с программой, многошаговое анкетирование, обработка заявок и административные уведомления. |
-| **Бот образовательных материалов** | Распространение цифрового контента с административной проверкой оплаты. |
+| **[Лендинг «Золотая ягода»](https://formulamarketplace.ru/)** | Адаптивный сайт образовательного сообщества с интерактивными секциями и анимацией. |
+| **[Telegram-бот «Золотая ягода»](https://t.me/GoldenYagodaClubBot)** | Знакомство с программой, многошаговое анкетирование, обработка заявок и административные уведомления. |
+| **[Бот образовательных материалов](https://t.me/pavel_solovyov_bot)** | Распространение цифрового контента с административной проверкой оплаты. |
 
 `Next.js` · `React` · `TypeScript` · `Node.js` · `SQLite` · `PostgreSQL` · `Telegram Bot API`
 
@@ -65,7 +65,7 @@ Senior iOS Developer. Моя основная специализация — н�
 
 `Swift` · `Vapor` · `Python` · `REST API` · `Docker`
 
-[Официальный сайт](https://sopax.wilwous.ru/)
+[Официальный сайт](https://sopaxpro.ru/)
 
 ### Wilwous NET — сетевая экосистема и автоматизация
 
@@ -75,7 +75,7 @@ Senior iOS Developer. Моя основная специализация — н�
 
 `Swift` · `Vapor` · `PostgreSQL` · `Xray` · `WebSocket` · `Telegram Bot API` · `Docker` · `Linux`
 
-[Сайт](https://net.wilwous.ru/) · [Telegram-бот](https://t.me/wilwous_vpn_bot)
+[Telegram-бот](https://t.me/wilwous_vpn_bot)
 
 ---
 
@@ -108,7 +108,7 @@ Senior iOS Developer. Моя основная специализация — н�
 <details>
 <summary><b>Дополнительные проекты и портфолио iOS</b></summary>
 
-Sopflow · Afishus · iWash · HouseHub · Notera · Weathery · AutoNews · AutoDigest · FakeNFT · Tracker · ImageFeed · MovieQuiz · To-Do List · ProductSliderApp · Authorization App · Counter · LTechTest
+Sopflow · Afishus · iWash · HouseHub · Notera · Weathery · AutoNews · AutoDigest · [FakeNFT](https://github.com/Wilwous/FakeNFT) · Tracker · ImageFeed · [MovieQuiz](https://github.com/Wilwous/MovieQuiz) · To-Do List · ProductSliderApp · Authorization App · Counter · LTechTest
 
 Дополнительные работы включают самостоятельные продукты, прототипы и технические тестовые проекты. Исходный код коммерческих продуктов и клиентские системы остаются закрытыми.
 
